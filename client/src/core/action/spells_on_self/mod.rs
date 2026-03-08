@@ -1,0 +1,27 @@
+
+pub mod anger;
+pub mod calm;
+pub mod clarity;
+pub mod confuse;
+pub mod cure;
+pub mod dampen;
+pub mod dry;
+pub mod fire;
+pub mod focus;
+pub mod forget;
+pub mod hate;
+pub mod heal;
+pub mod kindness;
+pub mod mesmerise;
+pub mod mobility;
+pub mod pacify;
+pub mod pervade;
+pub mod poison;
+pub mod recover;
+pub mod reflection;
+pub mod remember;
+pub mod resurrect;
+pub mod root;
+pub mod serum;
+pub mod stun;
+pub mod venom;
